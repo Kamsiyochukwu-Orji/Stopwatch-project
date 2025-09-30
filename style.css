@@ -1,0 +1,80 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --BG-COLOR: rgb(164, 4, 4);
+  --BTN-BG: rgb(254, 181, 44);
+  --FONT-COLOR: white;
+  --HOVER-COLOR: rgba(254, 180, 44, 0.833);
+}
+
+body {
+  font-family: monospace, sans-serif;
+  background-color: var(--BG-COLOR);
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+/* The timer container */
+.container {
+  text-align: center;
+  padding: 5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.container p {
+  color: var(--FONT-COLOR);
+  font-size: 5rem;
+  margin-bottom: 35px;
+}
+/* Time display  */
+#timeId {
+  font-size: 5rem;
+  font-weight: 800;
+  color: var(--FONT-COLOR);
+}
+/* My button container */
+.btn-container {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-container button {
+  background-color: var(--BTN-BG);
+  border: none;
+  padding: 10px;
+  width: 120px;
+  height: 120px;
+  text-align: center;
+  border-radius: 20px;
+  color: var(--FONT-COLOR);
+  font-size: 14px;
+  box-shadow: 5px 5px 2px rgba(230, 221, 221, 0.842);
+}
+
+/* Button hover effect */
+button:hover {
+  cursor: pointer;
+  background-color: var(--HOVER-COLOR);
+}
+
+@media screen and (max-width:767px) {
+  .container p{
+    font-size: 2rem;
+  }
+  #timeId{
+    font-size: 3rem;
+  }
+
+  .btn-container button{
+height: 75px;
+width: 75px;
+  }
+}
+
