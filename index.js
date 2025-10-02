@@ -20,7 +20,7 @@ toggleBtn.addEventListener("click", () => {
     running = true;
     paused = false;
     startTime = Date.now() - elapsedTime;
-    intervalId = setInterval(timeUpdate, 75);
+    intervalId = setInterval(timeUpdate, 1000);
     timeDisplay.textContent = `${hrs}:${mins}:${secs}`;
     toggleBtn.textContent = "Stop"; // change button label
   } else {
@@ -36,6 +36,7 @@ toggleBtn.addEventListener("click", () => {
 // Reset button functionality
 resetBtn.addEventListener("click", () => {
   paused = true;
+  running = false
   clearInterval(intervalId);
   startTime = 0;
   elapsedTime = 0;

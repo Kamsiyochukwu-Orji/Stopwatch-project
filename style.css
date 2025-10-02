@@ -6,9 +6,9 @@
 
 :root {
   --BG-COLOR: rgb(164, 4, 4);
-  --BTN-BG: rgb(254, 181, 44);
+  --BTN-BG: rgba(241, 241, 53, 0.836);
   --FONT-COLOR: white;
-  --HOVER-COLOR: rgba(254, 180, 44, 0.833);
+  --HOVER-COLOR: rgb(240, 240, 73);
 }
 
 body {
@@ -42,26 +42,28 @@ body {
 .btn-container {
   margin-top: 50px;
   display: flex;
-  justify-content: space-between;
+  column-gap: 50px;
 }
 
 .btn-container button {
   background-color: var(--BTN-BG);
   border: none;
-  padding: 10px;
-  width: 120px;
-  height: 120px;
-  text-align: center;
-  border-radius: 20px;
+  width: 160px;
+  height: 140px;
+  border-radius: 100px;
   color: var(--FONT-COLOR);
-  font-size: 14px;
-  box-shadow: 5px 5px 2px rgba(230, 221, 221, 0.842);
+  cursor: pointer;
+  font-size: 18px;           
+  font-weight: bold;
+  box-shadow: 25px 15px 5px rgba(36, 35, 35, 0.253);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
-/* Button hover effect */
-button:hover {
-  cursor: pointer;
-  background-color: var(--HOVER-COLOR);
+.btn-container button:hover{
+  background: var(--HOVER-COLOR);
 }
 
 @media screen and (max-width:767px) {
